@@ -25,13 +25,13 @@ jobs:
           F="entries/$(date +%Y-%m)/$D.md"
           mkdir -p "$(dirname "$F")"
 
-          W=$(curl -s --max-time 20 "wttr.in/Bekasi?format=%C+%t(%f)+hujan:%p+jam:%h" || echo "n/a")
+          W=$(curl -s --max-time 20 "wttr.in/Bekasi?format=%C+%t(%f)+rain:%p+humidity:%h" || echo "n/a")
 
           {
-            echo "# Jurnal $D"
+            echo "# Journal $D"
             echo
-            echo "- Cuaca Bekasi: $W"
-            echo "- Dibuat otomatis oleh GitHub Actions."
+            echo "- Bekasi weather: $W"
+            echo "- Generated automatically by GitHub Actions."
           } > "$F"
 
           git config user.name "journal-bot"

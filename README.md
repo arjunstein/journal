@@ -1,7 +1,7 @@
 # Journal
 
-Jurnal harian otomatis untuk Arjun / Otim Florist.
+Automated daily journal.
 
-- Entri harian di `entries/YYYY-MM/DD.md` — cuaca Bekasi (penting untuk bisnis bunga) + catatan.
-- Ditulis oleh GitHub Actions setiap hari jam 09:17 WIB — tidak butuh server nyala.
-- Server bisa menambah catatan manual kapan saja dengan push ke repo ini.
+- Daily entries in `entries/YYYY-MM/DD.md` — Bekasi weather + notes.
+- Written by GitHub Actions every day at 09:17 WIB (UTC+7) — no server needed.
+- Manual notes can be pushed to this repo at any time.
